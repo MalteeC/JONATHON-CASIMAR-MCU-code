@@ -1,0 +1,2 @@
+export const INVERTER_DISPLAY_WIDTH = 64;
+export const INVERTER_DISPLAY_HEIGHT = 32;

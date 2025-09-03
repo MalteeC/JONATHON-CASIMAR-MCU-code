@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "types": [
+      "arktype",
+      "@rsbuild/core/types",
+      "node",
+      "kysely",
+      "better-sqlite3",
+      "@trpc/server",
+      "express",
+      "ws",
+      "superjson"
+    ]
+  },
+  "include": ["../server"],
+  "exclude": ["../server/dist"],
+  "references": [{ "path": "./tsconfig.shared.json" }]
+}
